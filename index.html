@@ -20,6 +20,7 @@ a, a:visited, a:hover, a:active {
     font-family: "Arial Black", Gadget, sans-serif;
     font-size: 48px;
     margin-top: 0px;
+    border-bottom: 1px solid #676e95;
 }
 .main-menu-item {
     font-size: 18px;
@@ -30,11 +31,24 @@ a, a:visited, a:hover, a:active {
     text-decoration: none;
     color: #A5C9CA;
 }
+.section-title {
+    margin: 30px 0 0 42.5px;
+    color: #A5C9CA;
+    font-family: "Arial Black", Gadget, sans-serif;
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 1.5;
+}
 .gallery {
     margin-left: 50px;
     margin-right: auto;
     display: block;
     height: auto;
+}
+.gallery:after {
+    content: "";
+    display: table;
+    clear: both;
 }
 .thumb {
     position: relative;
@@ -89,16 +103,34 @@ a, a:visited, a:hover, a:active {
 
 <div class="title">stuff</div>
 
-<div class="gallery">
+<h2 class="section-title">current</h2>
 
-<div class="thumb" title="zero-graphics demo">
-    <div class="thumb-title"><a href="https://github.com/mm318/zero-graphics">zero-graphics demo</a></div>
-    <div class="img-frame"><a href="zero-graphics-demo/"><img class="image" src="zero-graphics-demo/screenshot.png"></img></a></div>
-</div>
+<div class="gallery">
 
 <div class="thumb" title="destruct mini-game">
     <div class="thumb-title"><a href="https://github.com/mm318/destruct">destruct</a></div>
     <div class="img-frame"><a href="destruct/"><img class="image" src="destruct/screenshot.png"></img></a></div>
+</div>
+
+<div class="thumb" title="jazz² resurrection">
+    <div class="thumb-title"><a href="https://github.com/mm318/jazz2-resurrection">jazz jackrabbit 2</a></div>
+    <div class="img-frame"><a href="jazz2-resurrection/"><img class="image" src="jazz2-resurrection/screenshot.png"></a></div>
+</div>
+
+<div class="thumb" title="slime volleyball">
+    <div class="thumb-title"><a href="https://github.com/mm318/slime-vball">slime volleyball</a></div>
+    <div class="img-frame"><a href="slime-vball/"><img class="image" src="slime-vball/screenshot.png"></a></div>
+</div>
+
+</div>
+
+<h2 class="section-title">old</h2>
+
+<div class="gallery">
+
+<div class="thumb" title="alien invasion">
+    <div class="thumb-title"><a href="https://beta.simmer.io/@dgsoftware/alien-invasion-resurrected">alien invasion</a></div>
+    <div class="img-frame"><a href="alien-invasion/"><img class="image" src="alien-invasion/screenshot.png"></a></div>
 </div>
 
 <div class="thumb" title="bombermaaan">
@@ -111,19 +143,9 @@ a, a:visited, a:hover, a:active {
     <div class="img-frame"><a href="super-mario-bros/"><img class="image" src="super-mario-bros/screenshot.png"></a></div>
 </div>
 
-<div class="thumb" title="alien invasion">
-    <div class="thumb-title"><a href="https://beta.simmer.io/@dgsoftware/alien-invasion-resurrected">alien invasion</a></div>
-    <div class="img-frame"><a href="alien-invasion/"><img class="image" src="alien-invasion/screenshot.png"></a></div>
-</div>
-
-<div class="thumb" title="jazz² resurrection">
-    <div class="thumb-title"><a href="https://github.com/mm318/jazz2-resurrection">jazz jackrabbit 2</a></div>
-    <div class="img-frame"><a href="jazz2-resurrection/"><img class="image" src="jazz2-resurrection/screenshot.png"></a></div>
-</div>
-
-<div class="thumb" title="slime volleyball">
-    <div class="thumb-title"><a href="https://github.com/mm318/slime-vball">slime volleyball</a></div>
-    <div class="img-frame"><a href="slime-vball/"><img class="image" src="slime-vball/screenshot.png"></a></div>
+<div class="thumb" title="zero-graphics demo">
+    <div class="thumb-title"><a href="https://github.com/mm318/zero-graphics">zero-graphics demo</a></div>
+    <div class="img-frame"><a href="zero-graphics-demo/"><img class="image" src="zero-graphics-demo/screenshot.png"></img></a></div>
 </div>
 
 </div>
